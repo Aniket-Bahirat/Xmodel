@@ -1,0 +1,41 @@
+.App {
+  text-align: center;
+  margin-top: 40px;
+}
+
+button {
+  margin: 8px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 5px;
+  background: teal;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: darkslategray;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 280px;
+}
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+}
